@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='260' viewBox='0 0 900 260' role='img' aria-label='Parthav J, Machine Learning and AI Engineer'>
+<style>.b{animation:blink 1s steps(2,start) infinite}.d{stroke-dasharray:6 6;animation:flow 1s linear infinite}@keyframes blink{to{visibility:hidden}}@keyframes flow{to{stroke-dashoffset:-12}}</style>
+<rect width='900' height='260' rx='10' fill='#18181b'/><rect x='0' y='0' width='8' height='260' fill='#e64500'/>
+<g font-family='Space Mono, ui-monospace, SFMono-Regular, Menlo, monospace'>
+<text x='40' y='44' fill='#e64500' font-size='14'>[ BOOT_SEQUENCE // PROFILE_READY ]</text>
+<text x='40' y='100' fill='#f4f4f5' font-size='46' font-weight='700'>PARTHAV J.<tspan class='b' fill='#e64500'>_</tspan></text>
+<text x='40' y='136' fill='#f4f4f5' font-size='20'>MACHINE LEARNING &amp; AI ENGINEER · TOLEDO, OH</text>
+<text x='40' y='162' fill='#a1a1aa' font-size='14'>Generative AI · Recommendation Systems · Fraud Detection · MLOps</text>
+<rect x='40' y='192' width='122' height='40' rx='4' fill='none' stroke='#e64500'/><text x='101' y='217' fill='#f4f4f5' font-size='14' text-anchor='middle'>DATA_IN</text>
+<line class='d' x1='162' y1='212' x2='214' y2='212' stroke='#e64500' stroke-width='2'/>
+<rect x='214' y='192' width='122' height='40' rx='4' fill='none' stroke='#e64500'/><text x='275' y='217' fill='#f4f4f5' font-size='14' text-anchor='middle'>FEATURES</text>
+<line class='d' x1='336' y1='212' x2='388' y2='212' stroke='#e64500' stroke-width='2'/>
+<rect x='388' y='192' width='122' height='40' rx='4' fill='none' stroke='#e64500'/><text x='449' y='217' fill='#f4f4f5' font-size='14' text-anchor='middle'>MODEL</text>
+<line class='d' x1='510' y1='212' x2='562' y2='212' stroke='#e64500' stroke-width='2'/>
+<rect x='562' y='192' width='122' height='40' rx='4' fill='none' stroke='#e64500'/><text x='623' y='217' fill='#f4f4f5' font-size='14' text-anchor='middle'>RANK</text>
+<line class='d' x1='684' y1='212' x2='736' y2='212' stroke='#e64500' stroke-width='2'/>
+<rect x='736' y='192' width='122' height='40' rx='4' fill='none' stroke='#e64500'/><text x='797' y='217' fill='#f4f4f5' font-size='14' text-anchor='middle'>SERVE</text>
+</g></svg>
